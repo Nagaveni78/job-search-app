@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ProJob - Job Search Platform</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="24style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2 class="logo">ProJob</h2>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Browse Jobs</a></li>
+            <li><a href="#">Companies</a></li>
+            <li><a href="#">Login</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Find Your Dream Job</h1>
+        <p>Search thousands of jobs from top companies</p>
+
+        <div class="search-bar">
+            <input type="text" placeholder="Job title or keyword">
+            <input type="text" placeholder="Location">
+            <button>Search</button>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- Sidebar Filters -->
+        <aside class="filters">
+            <h3>Filter Jobs</h3>
+
+            <label>Job Type</label>
+            <select>
+                <option>All</option>
+                <option>Full-Time</option>
+                <option>Part-Time</option>
+                <option>Remote</option>
+            </select>
+
+            <label>Experience Level</label>
+            <select>
+                <option>All</option>
+                <option>Entry</option>
+                <option>Mid</option>
+                <option>Senior</option>
+            </select>
+
+            <label>Salary Range</label>
+            <select>
+                <option>Any</option>
+                <option>$0 - $50k</option>
+                <option>$50k - $100k</option>
+                <option>$100k+</option>
+            </select>
+
+            <button class="apply-filter">Apply Filters</button>
+        </aside>
+
+        <!-- Job Listings -->
+        <main class="job-results">
+
+            <div class="job-card">
+                <h3>Frontend Developer</h3>
+                <p class="company">TechCorp</p>
+                <p class="location">Remote</p>
+                <p class="salary">$80,000 / year</p>
+                <button>Apply Now</button>
+            </div>
+
+            <div class="job-card">
+                <h3>Backend Developer</h3>
+                <p class="company">InnovateX</p>
+                <p class="location">New York</p>
+                <p class="salary">$95,000 / year</p>
+                <button>Apply Now</button>
+            </div>
+
+            <div class="job-card">
+                <h3>UI/UX Designer</h3>
+                <p class="company">DesignHub</p>
+                <p class="location">London</p>
+                <p class="salary">$70,000 / year</p>
+                <button>Apply Now</button>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ProJob | All Rights Reserved</p>
+    </footer>
+<script src="24script.js"></script>
+</body>
+</html>
+
